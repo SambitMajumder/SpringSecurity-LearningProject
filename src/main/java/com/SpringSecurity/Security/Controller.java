@@ -65,7 +65,7 @@ public class Controller {
             map.put("status", false);
             return new ResponseEntity<Object>(map, HttpStatus.UNAUTHORIZED);
         }
-        //STORING THE AUTHENTICATION OBJECT IN SECURITY CONTEXT
+        //STORING THE AUTHENTICATION OBJECT IN SECURITY CONTEXT FOR SPRING SECURITY
         SecurityContextHolder.getContext().setAuthentication(authentication);
         //GENERATE THE TOKEN
         UserDetails userDetails = (UserDetails) authentication.getPrincipal();
